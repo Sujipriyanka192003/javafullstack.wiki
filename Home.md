@@ -26,3 +26,4 @@ public class Main {
 OUTPUT: 
 ![QN 1](https://user-images.githubusercontent.com/123354092/224467150-ac0aa286-a141-43a8-804d-8306cbc0bdd6.PNG)
 
+### QN 2.
